@@ -92,3 +92,21 @@ After cutting a new release (git tag + `gh release create`), run:
 ```
 
 This generates a blog post on https://agricidaniel.com/blog/, handles cover image generation, SEO metadata, FAQ schema, internal linking, sitemap/llms.txt updates, Vercel deployment, and Google indexing.
+
+## Tägliche Arbeitsweise (Inbox, Daily Notes, Archiv)
+
+Drei Bausteine über dem reinen Wissens-Wiki, für die laufende Arbeit:
+
+- **`_inbox/`** (top-level, mutabel): Vorhof für noch nicht aufbereitete Inhalte, inkl. **Brain Dump** (`_inbox/Brain Dump.md`). Zwei Ausgänge — wird es zur Quelle → nach `.raw/` und `ingest`; ist es erledigt/überholt → nach `_archiv/` (oder löschen). Ziel: leere Inbox.
+- **`wiki/daily/YYYY-MM-DD.md`**: persönliches Arbeitsjournal (Aufgaben, Entscheidungen, Fortschritt, offene Punkte). Vorlage: `_templates/daily-note.md`.
+- **`_archiv/`** (top-level): Auslaufziel für Erledigtes/Inaktives, außerhalb von `wiki/` (nicht im Index/Graph), per Suche auffindbar.
+
+### Session-Routinen
+- **Start:** Die [[Tagesstart-Routine]] als kurze Checkliste anbieten (Termine, Nachrichten, offene Aufgaben, „Wo war ich?"-Briefing aus den letzten Daily Notes, Inbox prüfen, heutige Daily Note anlegen). Anbieten, nichts aufdrängen.
+- **„Wo war ich?":** die letzten 2–3 `wiki/daily/`-Einträge + aktive Themen lesen → kurzes Briefing.
+- **Ende:** einen `wiki/daily/`-Eintrag mit Tageszusammenfassung anbieten; Inbox aufräumen falls nötig.
+
+### Regeln
+- Verschieben/Löschen in `_inbox/` und `_archiv/` **nur auf Ansage**, nie eigenständig.
+- Wichtige Entscheidungen wandern als eigene Seite nach `wiki/decisions/`; der Tageseintrag verlinkt nur dorthin.
+- `.raw/` bleibt immutabel — Quellen wandern nicht ins Archiv.
